@@ -20,7 +20,7 @@ function searchWeather() {
     }
     var http = new XMLHttpRequest();
     var apiKey = 'YOUR_KEY';
-    var url = 'http://api.openweathermap.org/data/2.5/weather?q=' + cityName + '&units=metric&appid=' +  "9cf5037800d9daeff74f63485157a63b"; 
+    var url = 'http://api.openweathermap.org/data/2.5/weather?q=' + cityName + '&units=metric&appid=' +  "7d7767c42921d02a1d86ae54cbbdb852"; 
     var method = 'GET';
 
     http.open(method, url);
