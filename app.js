@@ -1,8 +1,4 @@
 "use strict";
-
-//var APPID ="4cd36ece9517406aec0d5a59522adc5f" ;
-//var APPID = "7d7767c42921d02a1d86ae54cbbdb852";
-//var APPID = "9cf5037800d9daeff74f63485157a63b";
 var temp;
 var loc;
 var humidity;
@@ -20,7 +16,7 @@ function searchWeather() {
     }
     var http = new XMLHttpRequest();
     var apiKey = 'YOUR_KEY';
-    var url = 'http://api.openweathermap.org/data/2.5/weather?q=' + cityName + '&units=metric&appid=' +  "7d7767c42921d02a1d86ae54cbbdb852"; 
+    var url = 'http://api.openweathermap.org/data/2.5/weather?q=' + cityName + '&units=metric&appid=' +  "9cf5037800d9daeff74f63485157a63b"; 
     var method = 'GET';
 
     http.open(method, url);
